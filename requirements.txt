@@ -1,0 +1,16 @@
+# Zaleznosci Python dla PDF Translator (wersja cross-platform)
+#
+# Instalacja:  pip install -r requirements.txt
+#
+# Uwaga dot. llama-cpp-python: na Windows i macOS pip zwykle sciaga gotowa,
+# skompilowana wersje (wheel) - nie potrzeba kompilatora C++. Jesli jednak
+# Twoj pip chce kompilowac ze zrodel, zobacz README.md (sekcja "Problemy").
+
+PySide6>=6.6,<6.8
+PyMuPDF>=1.24,<1.25
+pytesseract>=0.3.10,<0.4
+Pillow>=10.0,<11
+llama-cpp-python>=0.2.90,<0.3
+
+# Do budowania pliku .exe (nie jest wymagane do samego uruchomienia z kodu):
+pyinstaller>=6.6,<7
